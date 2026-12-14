@@ -39,3 +39,7 @@ https://bilingual-job.com/
 
 This project is created for a technical assessment and
 does not handle user registration directly.
+
+## Live Demo Link
+
+https://bonkers22h2.github.io/bilingual-job-landing/
