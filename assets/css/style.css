@@ -308,3 +308,71 @@ body {
         transform: none;
     }
 }
+
+/* CAREER OPPORTUNITY SECTION*/
+
+.careers-section {
+    background-color: var(--background-color);
+}
+
+.careers-section h2,
+.careers-section h3 {
+    color: var(--heading-color);
+}
+
+/* CAREER CARDS */
+
+.career-card {
+    padding: 24px;
+    border: 1px solid #e9ecef;
+    border-radius: 16px;
+    min-height: 120px;
+
+    display: flex;
+    align-items: center;
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.career-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-color: var(--primary-color);
+}
+
+
+.career-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e7f0ff;
+    color: var(--primary-color);
+
+    border-radius: 12px;
+    font-size: 28px;
+}
+
+
+.career-category {
+    display: block;
+    color: var(--secondary-color);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .career-card {
+        transition: none;
+    }
+
+    .career-card:hover {
+        transform: none;
+    }
+}
