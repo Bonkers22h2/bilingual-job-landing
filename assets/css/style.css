@@ -308,3 +308,86 @@ body {
         transform: none;
     }
 }
+
+/* HOW TO GET STARTED SECTION */
+
+.getting-started-section {
+    background-color: var(--hero-background);
+}
+
+.getting-started-section h2,
+.getting-started-section h3 {
+    color: var(--heading-color);
+}
+
+/* REGISTRATION JOURNEY */
+
+.journey-row {
+    position: relative;
+}
+
+.journey-step {
+    position: relative;
+    z-index: 1;
+    padding: 12px;
+}
+
+
+.step-number {
+    width: 64px;
+    height: 64px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-color);
+    color: white;
+
+    border: 6px solid #e7f0ff;
+    border-radius: 50%;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    margin: 0 auto 24px;
+
+    transition: transform 0.25s ease;
+}
+
+.step-icon {
+    font-size: 32px;
+    color: var(--primary-color);
+}
+
+.journey-step:hover .step-number {
+    transform: scale(1.1);
+}
+
+
+@media (min-width: 992px) {
+
+    .journey-row::before {
+        content: "";
+        position: absolute;
+
+        top: 68px;
+        left: 10%;
+        width: 80%;
+
+        border-top: 2px dashed #b9d5fc;
+
+        z-index: 0;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .step-number {
+        transition: none;
+    }
+
+    .journey-step:hover .step-number {
+        transform: none;
+    }
+}
